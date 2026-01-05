@@ -11,5 +11,9 @@ def sacar_dinheiro(*, valor, limite, limite_de_saques, saldo, ):
 def depositar_dinheiro(saldo, valor, extrato, /):
     print("deposiar valores na conta")
 
+def extrato(saldo, valor, extrato, /):
+    print("Mostrar extrato da conta do cliente")
+
+
 #funções obrigatorios: saque, depósito e exttrato. 
 #criar duas novas funções cadastro de clientes e criar conta
